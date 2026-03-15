@@ -1,0 +1,26 @@
+# Credentials & tokens
+digest_config.json
+credentials.json
+credentials.json.json
+token.json
+.google_token.json
+.outlook_token_cache.json
+
+# State files
+.digest_state.json
+.checkin_state.json
+.streak_data.json
+tg_inbox.json
+tg_queue.json
+tg_session.lock
+tg_offset.json
+reading_backlog.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/

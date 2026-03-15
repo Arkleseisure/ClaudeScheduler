@@ -1,0 +1,6 @@
+{
+  "telegram_token": "YOUR_TELEGRAM_BOT_TOKEN",
+  "telegram_chat_id": 0,
+  "timezone": "Europe/Zurich",
+  "day_end_hour": 6
+}
